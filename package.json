@@ -1,0 +1,38 @@
+{
+  "name": "datafin",
+  "version": "1.0.0",
+  "description": "DataFin - Financial Statement Processing with LangGraph Agent",
+  "main": "backend/app.py",
+  "scripts": {
+    "start:backend": "cd backend && python app.py",
+    "start:frontend": "cd frontend && npm start",
+    "build:frontend": "cd frontend && npm run build",
+    "install:frontend": "cd frontend && npm install",
+    "test:backend": "pytest tests/backend/ -v --cov=backend --cov-report=html --cov-report=term-missing",
+    "test:frontend": "cd frontend && npm test -- --coverage --watchAll=false",
+    "test:e2e": "playwright test tests/e2e/",
+    "test:e2e:ui": "playwright test tests/e2e/ --ui",
+    "test:e2e:headed": "playwright test tests/e2e/ --headed",
+    "test:all": "npm run test:backend && npm run test:frontend && npm run test:e2e",
+    "test:coverage": "npm run test:backend && npm run test:frontend",
+    "install:playwright": "playwright install",
+    "setup:test": "npm run install:frontend && npm run install:playwright"
+  },
+  "keywords": [
+    "financial",
+    "pdf-processing",
+    "langgraph",
+    "ai-agent",
+    "fastapi",
+    "react",
+    "typescript"
+  ],
+  "author": "DataFin Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "pytest": "^7.4.0",
+    "pytest-cov": "^4.1.0",
+    "pytest-asyncio": "^0.21.1"
+  }
+}

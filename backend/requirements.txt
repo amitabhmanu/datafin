@@ -1,0 +1,16 @@
+# Core FastAPI dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# PDF processing
+PyPDF2==3.0.1
+
+# Database and data handling
+chromadb==0.4.15
+
+# Data validation and serialization
+pydantic>=2.6.0
+
+# Additional utilities
+python-dotenv==1.0.0
